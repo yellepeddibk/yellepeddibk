@@ -16,7 +16,7 @@
 
 ## 👋 About Me
 
-I'm an Associate Data Engineer at **Pella Corporation** and a 2026 **Data Science** graduate of **Iowa State University** (CS minor, Summa Cum Laude, University Honors). I'm also co-authoring a statistics paper with Prof. Jarad Niemi on predicting FIRST Robotics Competition playoffs.
+I'm an Associate Data Engineer at **Pella Corporation** and a 2026 **Data Science** graduate of **Iowa State University** (CS minor, Summa Cum Laude, University Honors). Alongside my job, I do research, with projects so far in statistical modeling, computational genetics, computer vision, and storage systems.
 
 ---
 
@@ -29,6 +29,12 @@ I'm an Associate Data Engineer at **Pella Corporation** and a 2026 **Data Scienc
 - Local-first Python library and CLI for deterministic analysis of RAG and agent traces, covering retrieval, citation, tool use, latency, cost, and failure slices
 - Reproducible reports, opt-in LLM interpretation, automated tests, static analysis, and cross-platform CI
 
+### [JobIntel](https://github.com/yellepeddibk/jobintel)
+**Job Market Intelligence Pipeline**  
+`Python` `PostgreSQL` `Streamlit` `GitHub Actions`
+
+- Weekly pipeline that ingests job postings from 3 APIs into PostgreSQL and tracks skill-demand trends in a [Streamlit dashboard](https://jobintel-main.streamlit.app/)
+
 ---
 
 ## 💼 Experience & Research
@@ -36,7 +42,7 @@ I'm an Associate Data Engineer at **Pella Corporation** and a 2026 **Data Scienc
 ### Pella Corporation · Data Engineering
 `Databricks` `PySpark` `SQL` `Lakehouse`
 
-- Production data pipelines, data-quality checks, and natural-language data assistants in Databricks.
+- Production data pipelines, data-quality checks, and natural-language data assistants in Databricks
 
 ### John Deere ISG · Data Science & Analytics
 `Databricks` `Python` `OpenCV` `scikit-learn`
@@ -46,7 +52,7 @@ I'm an Associate Data Engineer at **Pella Corporation** and a 2026 **Data Scienc
 
 ### Iowa State University · Research & Teaching
 
-- Honors research in computational genetics ([as-twas-coloc](https://github.com/yellepeddibk/as-twas-coloc)), SI Leader for Algorithms, and TA for Database Management Systems.
+- Honors research in computational genetics ([as-twas-coloc](https://github.com/yellepeddibk/as-twas-coloc)), SI Leader for Algorithms, and TA for Database Management Systems
 
 ---
 
