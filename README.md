@@ -4,8 +4,6 @@
 
 ### Data Engineering • AI Systems • Applied ML • Research
 
-**Building useful systems. Learning fast. Shipping more.**
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhargav%20Yellepeddi-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bhargav-yellepeddi/)
 &nbsp;
 [![Email](https://img.shields.io/badge/Email-yellepeddibk%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yellepeddibk@gmail.com)
@@ -18,13 +16,7 @@
 
 ## 👋 About Me
 
-I'm a **Data Science graduate from Iowa State University** with a **CS minor**, **Summa Cum Laude**, and **University Honors**.
-
-I build across **data engineering, backend systems, applied ML, and research**, with a focus on reliable systems that solve real problems.
-
-Currently working as an **Associate Data Engineer @ Pella Corporation** while contributing to publication-targeted research in statistical modeling.
-
-> Research taught me patience. Teaching taught me clarity. Industry taught me execution. Building taught me ownership.
+I'm an Associate Data Engineer at **Pella Corporation** and a 2026 **Data Science** graduate of **Iowa State University** (CS minor, Summa Cum Laude, University Honors). I'm also co-authoring a statistics paper with Prof. Jarad Niemi on predicting FIRST Robotics Competition playoffs.
 
 ---
 
@@ -34,25 +26,8 @@ Currently working as an **Associate Data Engineer @ Pella Corporation** while co
 **Reliability analysis for RAG and AI-agent traces**  
 `Python` `PyPI` `Typed APIs` `LLM Evaluation` `CI`
 
-- Built a local-first Python library for deterministic analysis of RAG and agent traces
-- Supports retrieval, citation, tool, latency, cost, and failure-slice analysis through typed APIs
-- Includes reproducible reports, opt-in LLM interpretation, automated testing, static analysis, and cross-platform CI
-
-### [jobintel](https://github.com/yellepeddibk/jobintel)
-**Job Market Intelligence Pipeline**  
-`Python` `PostgreSQL` `Streamlit` `ETL` `GitHub Actions`
-
-- Aggregates job postings from **3 REST APIs** into PostgreSQL
-- Uses content hashing for idempotent ingestion and deduplication
-- Includes Streamlit analytics, automated ingestion, 340 pytest cases, and GitHub Actions CI
-
-### [as-twas-coloc](https://github.com/yellepeddibk/as-twas-coloc)
-**Reproducible Computational Genetics Pipeline**  
-`Python` `R` `GWAS` `S-PrediXcan` `COLOC`
-
-- Integrates GWAS summary statistics with GTEx v8 expression models
-- Uses S-PrediXcan and Bayesian colocalization to prioritize tissue-specific gene targets
-- Built around reproducibility, statistical rigor, and manuscript-ready analysis
+- Local-first Python library and CLI for deterministic analysis of RAG and agent traces, covering retrieval, citation, tool use, latency, cost, and failure slices
+- Reproducible reports, opt-in LLM interpretation, automated tests, static analysis, and cross-platform CI
 
 ---
 
@@ -61,20 +36,17 @@ Currently working as an **Associate Data Engineer @ Pella Corporation** while co
 ### Pella Corporation · Data Engineering
 `Databricks` `PySpark` `SQL` `Lakehouse`
 
-Building production data pipelines, validation frameworks, and governed analytics/AI infrastructure.
+- Production data pipelines, data-quality checks, and natural-language data assistants in Databricks.
 
 ### John Deere ISG · Data Science & Analytics
 `Databricks` `Python` `OpenCV` `scikit-learn`
 
 - Designed a **6-table data model over 15 equipment tables** in Databricks, deployed as infrastructure as code
 - Built a CV/ML pipeline processing **250,000+ images in 30 hours**
-- Explored NL2SQL workflows using LangChain and OpenAI APIs
 
 ### Iowa State University · Research & Teaching
 
-- Research across statistical modeling and computational genetics
-- SI Leader for Algorithms and Undergraduate TA for Database Management Systems
-- Developed FRC performance models across 15 events and 232 playoff matches
+- Honors research in computational genetics ([as-twas-coloc](https://github.com/yellepeddibk/as-twas-coloc)), SI Leader for Algorithms, and TA for Database Management Systems.
 
 ---
 
@@ -95,10 +67,9 @@ Building production data pipelines, validation frameworks, and governed analytic
   <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" /></a>
 </p>
 
-**Data:** Python, SQL, PySpark, Databricks, PostgreSQL  
-**ML:** pandas, NumPy, scikit-learn  
-**Backend:** Flask, REST APIs, Next.js, TypeScript  
-**Cloud / DevOps:** AWS, Docker, Terraform, GitHub Actions, Git
+**Also:** SQL, PySpark, Databricks, pandas, NumPy
+
+**Certification:** HashiCorp Certified: Terraform Associate (003)
 
 ---
 
@@ -118,9 +89,3 @@ Building production data pipelines, validation frameworks, and governed analytic
 </div>
 
 </details>
-
----
-
-**Certification:** HashiCorp Certified: Terraform Associate (003)
-
-📫 [LinkedIn](https://www.linkedin.com/in/bhargav-yellepeddi/) · [Email](mailto:yellepeddibk@gmail.com)
