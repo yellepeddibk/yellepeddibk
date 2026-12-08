@@ -22,7 +22,7 @@ I'm a **Data Science graduate from Iowa State University** with a **CS minor**, 
 
 I build across **data engineering, backend systems, applied ML, and research**, with a focus on reliable systems that solve real problems.
 
-Currently working as an **Associate Data Engineer @ Pella Corporation** while contributing to publication-targeted research in statistical modeling and computational genetics.
+Currently working as an **Associate Data Engineer @ Pella Corporation** while contributing to publication-targeted research in statistical modeling.
 
 > Research taught me patience. Teaching taught me clarity. Industry taught me execution. Building taught me ownership.
 
@@ -42,9 +42,9 @@ Currently working as an **Associate Data Engineer @ Pella Corporation** while co
 **Job Market Intelligence Pipeline**  
 `Python` `PostgreSQL` `Streamlit` `ETL` `GitHub Actions`
 
-- Aggregates **500+ jobs from 3 REST APIs** into PostgreSQL
-- Uses SHA-256 identifiers for idempotent ingestion and deduplication
-- Includes Streamlit analytics, automated ingestion, 48 pytest cases, and GitHub Actions CI
+- Aggregates job postings from **3 REST APIs** into PostgreSQL
+- Uses content hashing for idempotent ingestion and deduplication
+- Includes Streamlit analytics, automated ingestion, 340 pytest cases, and GitHub Actions CI
 
 ### [as-twas-coloc](https://github.com/yellepeddibk/as-twas-coloc)
 **Reproducible Computational Genetics Pipeline**  
@@ -64,15 +64,15 @@ Currently working as an **Associate Data Engineer @ Pella Corporation** while co
 Building production data pipelines, validation frameworks, and governed analytics/AI infrastructure.
 
 ### John Deere ISG · Data Science & Analytics
-`AWS` `Python` `OpenCV` `scikit-learn`
+`Databricks` `Python` `OpenCV` `scikit-learn`
 
-- Consolidated **15 API-backed tables into 6 datasets** in an AWS S3 data lake
+- Designed a **6-table data model over 15 equipment tables** in Databricks, deployed as infrastructure as code
 - Built a CV/ML pipeline processing **250,000+ images in 30 hours**
 - Explored NL2SQL workflows using LangChain and OpenAI APIs
 
 ### Iowa State University · Research & Teaching
 
-- Research across statistical modeling, computational genetics, storage systems, and machine learning
+- Research across statistical modeling and computational genetics
 - SI Leader for Algorithms and Undergraduate TA for Database Management Systems
 - Developed FRC performance models across 15 events and 232 playoff matches
 
@@ -86,7 +86,7 @@ Building production data pipelines, validation frameworks, and governed analytic
   <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" /></a>
   <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" /></a>
   <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" /></a>
-  <a href="https://www.djangoproject.com/"><img src="https://skillicons.dev/icons?i=django" /></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" /></a>
   <a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" /></a>
   <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" /></a>
   <a href="https://www.terraform.io/"><img src="https://skillicons.dev/icons?i=terraform" /></a>
@@ -97,7 +97,7 @@ Building production data pipelines, validation frameworks, and governed analytic
 
 **Data:** Python, SQL, PySpark, Databricks, PostgreSQL  
 **ML:** pandas, NumPy, scikit-learn  
-**Backend:** Django, REST APIs, Next.js, TypeScript  
+**Backend:** Flask, REST APIs, Next.js, TypeScript  
 **Cloud / DevOps:** AWS, Docker, Terraform, GitHub Actions, Git
 
 ---
@@ -124,9 +124,3 @@ Building production data pipelines, validation frameworks, and governed analytic
 **Certification:** HashiCorp Certified: Terraform Associate (003)
 
 📫 [LinkedIn](https://www.linkedin.com/in/bhargav-yellepeddi/) · [Email](mailto:yellepeddibk@gmail.com)
-
-<div align="center">
-
-### Clarity. Discipline. Execution.
-
-</div>
