@@ -64,7 +64,7 @@ I'm an Associate Data Engineer at **Pella Corporation** and a 2026 **Data Scienc
   <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" /></a>
   <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" /></a>
   <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" /></a>
-  <a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" /></a>
+  <a href="https://www.djangoproject.com/"><img src="https://skillicons.dev/icons?i=django" /></a>
   <a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" /></a>
   <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" /></a>
   <a href="https://www.terraform.io/"><img src="https://skillicons.dev/icons?i=terraform" /></a>
